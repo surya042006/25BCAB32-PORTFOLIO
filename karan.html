@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karan S | Cyber HUD Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", monospace;
+}
+
+body{
+    background: linear-gradient(135deg,#020617,#000);
+    color:#00ff99;
+    min-height:100vh;
+}
+
+/* HUD Frame */
+body::before{
+    content:"";
+    position:fixed;
+    inset:15px;
+    border:2px solid rgba(0,255,153,0.35);
+    box-shadow:0 0 20px rgba(0,255,153,0.2);
+    pointer-events:none;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:40px 20px;
+    border-bottom:1px solid rgba(0,255,153,0.3);
+}
+
+header h1{
+    font-size:2.8rem;
+    letter-spacing:5px;
+    text-shadow:0 0 15px #00ff99;
+}
+
+header p{
+    margin-top:10px;
+    color:#9fffdc;
+    letter-spacing:2px;
+}
+
+/* Sections */
+section{
+    padding:40px 10%;
+}
+
+.panel{
+    border:1px solid rgba(0,255,153,0.5);
+    padding:25px;
+    margin-bottom:30px;
+    background:rgba(0,0,0,0.45);
+    box-shadow:0 0 20px rgba(0,255,153,0.15);
+}
+
+.panel h2{
+    margin-bottom:15px;
+    color:#00ffaa;
+    letter-spacing:3px;
+    border-bottom:1px dashed rgba(0,255,153,0.4);
+    padding-bottom:8px;
+}
+
+ul{
+    list-style:none;
+    line-height:1.8;
+}
+
+ul li::before{
+    content:"▸ ";
+    color:#00ff99;
+}
+
+/* Contact links */
+.contact a{
+    display:block;
+    margin-top:12px;
+    color:#00ff99;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    text-shadow:0 0 12px #00ff99;
+    transform:translateX(5px);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:0.85rem;
+    color:#7fffd4;
+    border-top:1px solid rgba(0,255,153,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>KARAN S</h1>
+    <p>CYBER HUD INTERFACE | STUDENT PORTFOLIO</p>
+</header>
+
+<section>
+
+    <div class="panel">
+        <h2>ABOUT ME</h2>
+        <p>
+            I am a motivated student with an interest in technology and cyber-style
+            interfaces. I enjoy learning how systems work and building futuristic
+            digital experiences. My goal is to grow my skills and succeed in the
+            technology field.
+        </p>
+    </div>
+
+    <div class="panel">
+        <h2>EDUCATION</h2>
+        <ul>
+            <li>
+                <strong>10th Grade</strong><br>
+                Florence High School
+            </li>
+            <li>
+                <strong>PUC (2nd PUC)</strong><br>
+                Vision PU College
+            </li>
+        </ul>
+    </div>
+
+    <div class="panel contact">
+        <h2>CONTACT</h2>
+
+        <!-- Phone -->
+        <a href="tel:+918296262158">📞 Call: 8296262158</a>
+
+        <!-- Email -->
+        <a href="mailto:25bcab32@kristujayanti.com">
+            📧 Email: 25bcab32@kristujayanti.com
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/karan-s-a0821a380" target="_blank">
+            🔗 LinkedIn Profile
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/x.leo_karan.x" target="_blank">
+            📸 Instagram: x.leo_karan.x
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Karan S | Cyber HUD Portfolio
+</footer>
+
+</body>
+</html>
